@@ -1,3 +1,4 @@
+import './logger.js';
 import { Client, GatewayIntentBits } from 'discord.js';
 import { createClient } from '@supabase/supabase-js';
 
